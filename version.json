@@ -1,0 +1,12 @@
+{
+  "versionCode": 206,
+  "versionName": "2.96",
+  "apk": "https://github.com/MikiFabio/telaio-tv-releases/releases/download/v2.96/TelaioTV-2.96.apk",
+  "apkSha256": "764c8d23a3b7ab8dba64c1dda74264d4adc02acaf640fc303cce46befd1226ae",
+  "notes": "Piu' modifiche in una versione (per risparmiare minuti di GitHub):\n- Lista canali cifrata: nell'APK e nel repo pubblico c'e' solo channels.bin (AES-256-GCM); la firma resta sul testo in chiaro e l'app la verifica dopo averla aperta. La lista in chiaro resta solo nel repo privato. La compilazione si ferma se nell'APK finisse la lista in chiaro.\n- Test a ogni compilazione: oltre al bordo del fuoco, i controlli grafici gravi (testo tagliato, contrasto, sovrapposizioni) su telefono, TV e proiettore con testo normale e grande, e la raggiungibilita' col telecomando sulla TV (Home, Impostazioni, lettore). Se falliscono, la versione non si pubblica. La batteria completa (tutti i temi, lingue e schermate) resta a mano.\n- Controllo settimanale dei canali spostato nel repo privato (la lista in chiaro non esce).",
+  "channels": {
+    "updated": 1797876003,
+    "sha256": "d792b3f429161d551b77b79eedaa49c44f79bd2217a265a96de8df146836c662",
+    "file": "channels.bin"
+  }
+}
