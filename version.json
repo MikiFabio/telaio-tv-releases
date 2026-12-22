@@ -1,12 +1,12 @@
 {
-  "versionCode": 211,
-  "versionName": "3.01",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.01/TelaioTV-3.01.apk",
-  "apkSha256": "21b9899a3042269d8b73f56314933fd064a04773c3f6031fd8e0d585028180cf",
-  "notes": "- Riquadro \"Diretta non disponibile\" sul telefono: i tre pulsanti si vedono sempre interi. Se non stanno in una riga, \"Canale prima\" e \"Canale dopo\" sono affiancati e sotto c'e' \"Pagina ufficiale\". Si risistemano anche ruotando il telefono.\n- Corretta una chiusura improvvisa: scegliendo sulla mappa una regione dal nome lungo (es. Trentino-Alto Adige), se l'etichetta era piu' larga della mappa l'app si chiudeva. Ora il testo si adatta.\n- Opzioni del lettore col telefono in orizzontale e sul proiettore: le voci in piu' si scorrono dentro il riquadro (prima finivano sopra i pulsanti) e il suggerimento in alto non si sovrappone.\n- Mappa: il nome della regione sta accanto alla regione scelta, non piu' sopra.\n- Testo grande: il titolo di una regione dal nome lungo va a capo senza tagliarsi.\n- Controlli grafici anche su: opzioni del lettore aperte, vista per regione, Home classica e Mosaico, su tutti i dispositivi.\n- Controlli grafici piu' severi: a ogni compilazione si controlla questo riquadro anche sul telefono (pure piccolo e con testo grande), e nessuna riga di pulsanti puo' piu' finire tagliata di lato.",
+  "versionCode": 212,
+  "versionName": "3.02",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.02/TelaioTV-3.02.apk",
+  "apkSha256": "5632282a76612a5ce70f309550d925178f831cc06803b873c7aa110dd7615a45",
+  "notes": "- 2 consigli regionali nuovi, in fondo alla loro regione: Molise (YouTube) e Friuli-Venezia Giulia (pagina ufficiale della diretta).",
   "channels": {
-    "updated": 1797956907,
-    "sha256": "480d2cad1ec9453b28f0377c6c831ea424124416eee632517e018e38601fe074",
+    "updated": 1797958158,
+    "sha256": "30f6340342fe3958f7b29bab3f6e7ae57b69dee08a18910013923364fb59a05b",
     "file": "channels.bin"
   }
 }
