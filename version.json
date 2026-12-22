@@ -1,12 +1,12 @@
 {
-  "versionCode": 209,
-  "versionName": "2.99",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v2.99/TelaioTV-2.99.apk",
-  "apkSha256": "37de496c2a26609a30a45156ac4edd1c6cee7f6b3d44805f19bf3b711b790708",
-  "notes": "- èTV+ (Marche, 17) ora si apre: diretta dal sito ufficiale di èTV Marche. Controllati anche gli altri 18 canali regionali senza diretta: nessuna diretta ufficiale trovata, restano in elenco.\n- Sicurezza, controllo completo:\n  - Aggiornamenti: l'APK si scarica solo dalle release di Telaio TV e, prima di installarlo, si controlla che sia davvero Telaio TV e piu' recente.\n  - Gli indirizzi dei flussi visti nelle pagine web non si salvano piu'; quelli salvati in passato si cancellano da soli.\n  - Solo HTTPS, senza eccezioni: i quattro siti ammessi in HTTP non ne hanno piu' bisogno.\n  - Dai player di YouTube, Dailymotion e Twitch si aprono fuori solo link HTTPS.\n  - Compilazione: permessi in sola lettura e azioni di GitHub fissate alla versione esatta.",
+  "versionCode": 210,
+  "versionName": "3.00",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.00/TelaioTV-3.00.apk",
+  "apkSha256": "1187894e13adaa0742a1d0e1f4f955d23c670896f2002e663de4ce219ddb2445",
+  "notes": "- App piu' leggera da scaricare: la libreria della traduzione dei sottotitoli ora viaggia compressa. Nessuna funzione tolta.\n- 5 consigli regionali nuovi, in fondo alla loro regione: Abruzzo, Basilicata, Piemonte, Trentino-Alto Adige (Regione) e Consiglio Valle (Valle d'Aosta).",
   "channels": {
-    "updated": 1797953897,
-    "sha256": "18036816cf5e811805ded34bc5b1603a5e2d40f6a462ac317183f26fa9a659e1",
+    "updated": 1797954719,
+    "sha256": "752e689ec97fa4f78147791c15f1592c500e5c1426f164d3d56551333383eac6",
     "file": "channels.bin"
   }
 }
