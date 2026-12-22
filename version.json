@@ -1,12 +1,12 @@
 {
-  "versionCode": 210,
-  "versionName": "3.00",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.00/TelaioTV-3.00.apk",
-  "apkSha256": "1187894e13adaa0742a1d0e1f4f955d23c670896f2002e663de4ce219ddb2445",
-  "notes": "- App piu' leggera da scaricare: la libreria della traduzione dei sottotitoli ora viaggia compressa. Nessuna funzione tolta.\n- 5 consigli regionali nuovi, in fondo alla loro regione: Abruzzo, Basilicata, Piemonte, Trentino-Alto Adige (Regione) e Consiglio Valle (Valle d'Aosta).",
+  "versionCode": 211,
+  "versionName": "3.01",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.01/TelaioTV-3.01.apk",
+  "apkSha256": "21b9899a3042269d8b73f56314933fd064a04773c3f6031fd8e0d585028180cf",
+  "notes": "- Riquadro \"Diretta non disponibile\" sul telefono: i tre pulsanti si vedono sempre interi. Se non stanno in una riga, \"Canale prima\" e \"Canale dopo\" sono affiancati e sotto c'e' \"Pagina ufficiale\". Si risistemano anche ruotando il telefono.\n- Corretta una chiusura improvvisa: scegliendo sulla mappa una regione dal nome lungo (es. Trentino-Alto Adige), se l'etichetta era piu' larga della mappa l'app si chiudeva. Ora il testo si adatta.\n- Opzioni del lettore col telefono in orizzontale e sul proiettore: le voci in piu' si scorrono dentro il riquadro (prima finivano sopra i pulsanti) e il suggerimento in alto non si sovrappone.\n- Mappa: il nome della regione sta accanto alla regione scelta, non piu' sopra.\n- Testo grande: il titolo di una regione dal nome lungo va a capo senza tagliarsi.\n- Controlli grafici anche su: opzioni del lettore aperte, vista per regione, Home classica e Mosaico, su tutti i dispositivi.\n- Controlli grafici piu' severi: a ogni compilazione si controlla questo riquadro anche sul telefono (pure piccolo e con testo grande), e nessuna riga di pulsanti puo' piu' finire tagliata di lato.",
   "channels": {
-    "updated": 1797954719,
-    "sha256": "752e689ec97fa4f78147791c15f1592c500e5c1426f164d3d56551333383eac6",
+    "updated": 1797956907,
+    "sha256": "480d2cad1ec9453b28f0377c6c831ea424124416eee632517e018e38601fe074",
     "file": "channels.bin"
   }
 }
