@@ -1,12 +1,12 @@
 {
-  "versionCode": 208,
-  "versionName": "2.98",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v2.98/TelaioTV-2.98.apk",
-  "apkSha256": "45ab806b5f868b0a396f55eefa83b237963c04c0440f8874e83621ce8184dd13",
-  "notes": "- Canali a evento: 19 nuovi in Notizie, Sport e Istituzioni (Adnkronos, ANSA, Corriere, Repubblica, Palazzo Chigi, Federvolley e altri) e 14 consigli regionali e provinciali, in fondo alla loro regione. Pallino verde: in onda, e sale in cima; grigio: non in onda.\n- Categorie su piu' righe, senza scorrere di lato: Atlante e Home classica (dove anche le regioni vanno a capo).\n- Canali Mediaset: si apre l'app Mediaset Infinity, se installata; altrimenti la pagina ufficiale.\n- I canali a evento entrano nello zapping solo quando sono in onda.",
+  "versionCode": 209,
+  "versionName": "2.99",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v2.99/TelaioTV-2.99.apk",
+  "apkSha256": "37de496c2a26609a30a45156ac4edd1c6cee7f6b3d44805f19bf3b711b790708",
+  "notes": "- èTV+ (Marche, 17) ora si apre: diretta dal sito ufficiale di èTV Marche. Controllati anche gli altri 18 canali regionali senza diretta: nessuna diretta ufficiale trovata, restano in elenco.\n- Sicurezza, controllo completo:\n  - Aggiornamenti: l'APK si scarica solo dalle release di Telaio TV e, prima di installarlo, si controlla che sia davvero Telaio TV e piu' recente.\n  - Gli indirizzi dei flussi visti nelle pagine web non si salvano piu'; quelli salvati in passato si cancellano da soli.\n  - Solo HTTPS, senza eccezioni: i quattro siti ammessi in HTTP non ne hanno piu' bisogno.\n  - Dai player di YouTube, Dailymotion e Twitch si aprono fuori solo link HTTPS.\n  - Compilazione: permessi in sola lettura e azioni di GitHub fissate alla versione esatta.",
   "channels": {
-    "updated": 1797952130,
-    "sha256": "2084f409a6eab366e767056c06a865a4823069b3eba27ddd91235210af9bb962",
+    "updated": 1797953897,
+    "sha256": "18036816cf5e811805ded34bc5b1603a5e2d40f6a462ac317183f26fa9a659e1",
     "file": "channels.bin"
   }
 }
