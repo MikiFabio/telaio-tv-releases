@@ -1,12 +1,12 @@
 {
-  "versionCode": 206,
-  "versionName": "2.96",
-  "apk": "https://github.com/MikiFabio/telaio-tv-releases/releases/download/v2.96/TelaioTV-2.96.apk",
-  "apkSha256": "764c8d23a3b7ab8dba64c1dda74264d4adc02acaf640fc303cce46befd1226ae",
-  "notes": "Piu' modifiche in una versione (per risparmiare minuti di GitHub):\n- Lista canali cifrata: nell'APK e nel repo pubblico c'e' solo channels.bin (AES-256-GCM); la firma resta sul testo in chiaro e l'app la verifica dopo averla aperta. La lista in chiaro resta solo nel repo privato. La compilazione si ferma se nell'APK finisse la lista in chiaro.\n- Test a ogni compilazione: oltre al bordo del fuoco, i controlli grafici gravi (testo tagliato, contrasto, sovrapposizioni) su telefono, TV e proiettore con testo normale e grande, e la raggiungibilita' col telecomando sulla TV (Home, Impostazioni, lettore). Se falliscono, la versione non si pubblica. La batteria completa (tutti i temi, lingue e schermate) resta a mano.\n- Controllo settimanale dei canali spostato nel repo privato (la lista in chiaro non esce).",
+  "versionCode": 207,
+  "versionName": "2.97",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v2.97/TelaioTV-2.97.apk",
+  "apkSha256": "661974dd4436ae045dbc7d1f7956c7b850a724895277d60bb7d1423b3f53d6ba",
+  "notes": "- 12 canali nuovi, tutti dai siti ufficiali: Bike Channel (259) e ACI Sport TV in Sport; BeJoy.kids (247) in Bambini; Class TV Moda (883) in Stile di vita; Radiofreccia TV (258) e RTL 102.5 Traffic, Best, Napulè, Disco, Caliente e Bro&Sis (739-744) in Musica e radio TV; ArteIN (133) in Altri.\n- La7 e La7 Cinema: ognuno apre la sua diretta su La7Play (prima aprivano la stessa pagina).\n- Class CNBC e Siciliauno TV nel lettore di Telaio, con il player ufficiale (Dailymotion e Twitch) al posto della pagina web.\n- Nuova scheda \"Istituzioni\": Camera, Senato e Vatican News. Euronews Italia e Radio Radicale passano in Notizie; Nexo TV, C'è TV, Romantica TV, AGR TV, Rete TV Italia e TCI Italia in Altri. Preferiti e ultimo canale restano.\n- Aggiornamenti e segnalazioni: indirizzi nuovi di mfblab (quello vecchio resta di riserva).",
   "channels": {
-    "updated": 1797876003,
-    "sha256": "d792b3f429161d551b77b79eedaa49c44f79bd2217a265a96de8df146836c662",
+    "updated": 1797950297,
+    "sha256": "c205d1a59eea785c5614c7e85eaa7a69b25078640031ac5ab04a32aea4e16bd6",
     "file": "channels.bin"
   }
 }
