@@ -1,12 +1,12 @@
 {
-  "versionCode": 213,
-  "versionName": "3.03",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.03/TelaioTV-3.03.apk",
-  "apkSha256": "c12a3d1c86069edf44ab38a4b5f9c8ff381a1487abdb12164ff69859dbc7682a",
-  "notes": "- 63 canali nuovi, tutti da siti o player ufficiali (472 in tutto).\n- 37 TV e radio con video nelle regioni: Calabria 9, Campania 6, Sicilia 5, Emilia-Romagna 4, Lombardia 4, Abruzzo, Lazio e Toscana 2, Liguria, Puglia e Veneto 1.\n- 14 nazionali: Giornale Radio News TV, Motori TV, TMW Radio, Radio Bianconera, Lega Serie A, FIGC Azzurri, Marcopolo, UniNettuno, Teatro TV, Wedding TV, Telepace, Orler TV, Telearte, Aurora Arte.\n- 12 consigli comunali delle citta' metropolitane, nella loro regione sotto \"Istituzioni\": Roma, Milano, Torino, Genova, Venezia, Bologna, Firenze, Cagliari, Reggio Calabria, Palermo, Catania, Messina.\n- Vista doppia: ruotando il telefono i due canali si risistemano da soli, e i nomi non finiscono sotto la barra di stato.\n- Codice QR delle segnalazioni: intero anche su proiettore e schermi bassi.\n- Controlli grafici anche su vista doppia e finestre di dialogo, su tutti i dispositivi.",
+  "versionCode": 214,
+  "versionName": "3.04",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.04/TelaioTV-3.04.apk",
+  "apkSha256": "547adcef5c9b9cdf236aa06d13e3f8526a8e63c6763ef9c9299fb2be74d19792",
+  "notes": "- Nuova scheda \"Saperi\": 18 canali di video da guardare quando si vuole, non dirette, divisi in Riparazioni, Casa e fai da te, Scuola e università, Diritto, Salute e primo soccorso.\n- I video partono nel lettore di Telaio con il player ufficiale di YouTube, dal più recente e senza gli \"short\" verticali.\n- Pulsante per scegliere tra gli ultimi video, video precedente e successivo, e pagina con tutti i video del canale.\n- TV: OK per i comandi (pausa in primo piano), destra e sinistra per andare avanti e indietro di 10 secondi. Telefono: comandi di YouTube.\n- Si riprende dal punto in cui si era rimasti, canale per canale.\n- 3 canali in diretta nuovi: Gambero Rosso TV (Stile di vita), Italian Fishing TV (Sport), Urania News (Notizie).",
   "channels": {
-    "updated": 1797970354,
-    "sha256": "d5bd36c2d2ef4b53796ffff7b86a0c8304532b83e7388e43b1605eb824afd8f5",
+    "updated": 1798020022,
+    "sha256": "657579e86725bf639611718d40a24d1933408cc955ab4aa9e08abe1467355a56",
     "file": "channels.bin"
   }
 }
