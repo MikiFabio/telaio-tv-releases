@@ -1,12 +1,12 @@
 {
-  "versionCode": 214,
-  "versionName": "3.04",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.04/TelaioTV-3.04.apk",
-  "apkSha256": "547adcef5c9b9cdf236aa06d13e3f8526a8e63c6763ef9c9299fb2be74d19792",
-  "notes": "- Nuova scheda \"Saperi\": 18 canali di video da guardare quando si vuole, non dirette, divisi in Riparazioni, Casa e fai da te, Scuola e università, Diritto, Salute e primo soccorso.\n- I video partono nel lettore di Telaio con il player ufficiale di YouTube, dal più recente e senza gli \"short\" verticali.\n- Pulsante per scegliere tra gli ultimi video, video precedente e successivo, e pagina con tutti i video del canale.\n- TV: OK per i comandi (pausa in primo piano), destra e sinistra per andare avanti e indietro di 10 secondi. Telefono: comandi di YouTube.\n- Si riprende dal punto in cui si era rimasti, canale per canale.\n- 3 canali in diretta nuovi: Gambero Rosso TV (Stile di vita), Italian Fishing TV (Sport), Urania News (Notizie).",
+  "versionCode": 215,
+  "versionName": "3.05",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.05/TelaioTV-3.05.apk",
+  "apkSha256": "f3020e1f94175b4ad39107960872569e8a1b0e013ccf074f503640ea277caf56",
+  "notes": "- Nuova scheda \"Podcast\": 55 podcast ufficiali divisi per regione, anche in fondo ai canali di ogni regione.\n- Le puntate si ascoltano subito o si scaricano per quando sei senza internet (es. in aereo), con avviso se usi i dati mobili.\n- Lettore dei podcast: 15 secondi indietro, 30 avanti, riprende da dove eri rimasto e continua a schermo spento.\n- \"Saperi\": nuovo gruppo Cucina con 9 canali di ricette.\n- L'avviso di una nuova versione compare solo dentro l'app, quando il logo iniziale e' finito.\n- I 18 canali senza una diretta ufficiale sono nascosti. Per rivederli: Impostazioni, \"Canali senza diretta\". I preferiti restano visibili.",
   "channels": {
-    "updated": 1798020022,
-    "sha256": "657579e86725bf639611718d40a24d1933408cc955ab4aa9e08abe1467355a56",
+    "updated": 1798050070,
+    "sha256": "b0fc565ce0aed8668649e15fb8129f9db769e0fa961faa54962b226dc27d911e",
     "file": "channels.bin"
   }
 }
