@@ -1,12 +1,12 @@
 {
-  "versionCode": 217,
-  "versionName": "3.07",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.07/TelaioTV-3.07.apk",
-  "apkSha256": "a587feff55c74e41f479bb90e4593549e6b793b8bef15c73e7de4b008f14867f",
-  "notes": "- \"Saperi\" solo da fonti affidabili: 25 canali di enti, universita', musei, fondazioni ed editori noti. Tolti 16 canali di privati e aziende e UniNettuno (negli ultimi video quasi solo promozione).\n- Nuovi argomenti: Scienza, Arte e storia, Economia e consumi. Tolti Riparazioni e Casa e fai da te: nessuna fonte istituzionale trovata.\n- In cima \"Novita'\" (l'ultimo video di ogni canale) e \"Piu' visti\" (il video recente piu' visto di ogni canale). Si aggiornano da soli; i video dichiarati pubblicita' nel titolo non vi compaiono.\n- In ogni argomento i canali sono in ordine di popolarita'.\n- Cucina: Italia Squisita, Cookist, GialloZafferano, Gambero Rosso, Il Cucchiaio d'Argento, Slow Food.\n- Podcast: restano 37, di enti, universita', radio, testate, editori e associazioni riconoscibili. Tolti 18 di autori privati o non verificabili.",
+  "versionCode": 218,
+  "versionName": "3.08",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.08/TelaioTV-3.08.apk",
+  "apkSha256": "3365de2ec7de219b1a93b51ab74157ae69f15b9841dcccc7bab245ee8bfaaaa2",
+  "notes": "- Home classica sul telefono: tolte le pillole in alto. Portavano alle sezioni, ma sembravano le schede dell'Atlante.\n- Home classica sul telefono: la mappa d'Italia sta subito sotto \"La tua TV\", grande come nell'Atlante. Toccando una regione si arriva ai suoi canali.\n- \"Novita'\" e \"Piu' visti\" anche nella Home classica, dentro Saperi (nella 3.07 c'erano solo nell'Atlante).\n- Sulla TV la Home classica tiene pillole e mappa in fondo: col telecomando servono per non scorrere tutto.",
   "channels": {
-    "updated": 1798108850,
-    "sha256": "7485e54b786359356177b2b51bd8c8b08c492e958211e94649fce372aec538ef",
+    "updated": 1798109708,
+    "sha256": "892ad3d198fd4fbeed1961cf247e87d664be11439e2b1058cf985c85ba1d1524",
     "file": "channels.bin"
   }
 }
