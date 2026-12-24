@@ -1,12 +1,12 @@
 {
-  "versionCode": 219,
-  "versionName": "3.09",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.09/TelaioTV-3.09.apk",
-  "apkSha256": "dd0cfbd8431edc21a4d9af8394da4e3b05e31b7265e5388c57658a274f83e841",
-  "notes": "- Atlante su telefono e tablet: con \"Tutta Italia\" la mappa grigia non c'e' piu', cosi' schede e canali partono subito in alto. Con \"Per regione\" la mappa torna, per scegliere la regione. Sulla TV non cambia: sta di lato e non toglie spazio.",
+  "versionCode": 220,
+  "versionName": "3.10",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.10/TelaioTV-3.10.apk",
+  "apkSha256": "41e366bd16e88acea5af95fff8e79a774862e69db063571297fe118996ec7b89",
+  "notes": "- 2 canali regionali ora in diretta dentro Telaio: Teleuniverso (Lazio) e Canale 8 (Campania).\n- Tolto Telesanremo: il suo sito ora porta a Radio Sanremo TV, che c'era gia'.\n- Tolto C'e' TV: il sito dichiara di essere il progetto di una persona, non un'emittente.\n- Tolto Boing Plus: su Mediaset Infinity c'e' solo Boing. Sul digitale terrestre il 45 trasmette ancora.\n- Tolti 13 canali regionali senza una diretta ufficiale: Lucania TV, Telecapri, il13, T9, Info 2000, Teledue, Odeon 24 Sardegna, TTS, TRM (Sicilia), Telerent, TVM, TKronplatz, Umbria+ TRT.\n- Alma TV: i filtri contro pubblicita' e banner restano spenti, come per Donna TV (stesso tipo di sito), altrimenti il video puo' non partire.\n- Telefono e tablet: la stella dei preferiti non copre piu' i nomi dei canali senza numero.",
   "channels": {
-    "updated": 1798111602,
-    "sha256": "7c8a023bd5c12cc5cc6cf74e07456b34a400809b7f46900534176260563fbb91",
+    "updated": 1798115459,
+    "sha256": "9ca4b04f41b4b264a778c82b76130d118c59e831d72a26a85215ed0d3adee1e9",
     "file": "channels.bin"
   }
 }
