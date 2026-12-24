@@ -1,12 +1,12 @@
 {
-  "versionCode": 222,
-  "versionName": "3.12",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.12/TelaioTV-3.12.apk",
-  "apkSha256": "60b167ac5aabf3e33964a11fc8533cf2add5736d8d2b39eb46b7282167042081",
-  "notes": "- TV8, Cielo e Sky TG24 partono nel lettore di Telaio come i canali Rai: stessa barra, qualita', sottotitoli automatici, doppia visione e trasmissione alla TV. Si vedono solo dall'Italia (o con la VPN).\n- Canali Mediaset, La7, La7 Cinema e canali Discovery (Nove, Real Time, DMAX, Giallo, Food Network, HGTV, Discovery, Discovery Turbo): si aprono nel lettore, non piu' nel sito o in un'altra app. Telaio usa il player del sito ufficiale e lo mette a tutto schermo; la pubblicita' resta quella del sito.\n- Mediaset e La7 chiedono un account gratuito: se il sito lo chiede compare \"Accedi\" e si entra dalla sua pagina, dentro Telaio, anche col telecomando. Si fa una volta sola, poi il canale riparte.\n- Impostazioni, \"Accessi\": per entrare prima o uscire. La password va solo al sito: Telaio non la legge e non la salva.\n- Cookie di questi siti: Telaio sceglie sempre \"Continua senza accettare\".\n- L'app ufficiale, se installata, si apre dalla rotella del lettore.\n- Rai e Sky: se la diretta si ferma dopo un po', Telaio la riapre da solo una volta.",
+  "versionCode": 223,
+  "versionName": "3.13",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.13/TelaioTV-3.13.apk",
+  "apkSha256": "adb20d6acb46524631cfe45a3558840c430e63c7170ebe5ab1f29456bf580e42",
+  "notes": "- Mediaset, Nove e gli altri canali Discovery: si sentiva l'audio ma restava la schermata di attesa. Ora Telaio trova il video ovunque il sito lo metta e lo mostra appena parte, spot compresi.\n- Se si sente l'audio e il video non si trova, si vede comunque il player del sito. La pagina non si ricarica piu' mentre trasmette.\n- Se la diretta si ferma perche' il sito vuole l'account, compare Accedi invece di riaprire la pagina.\n- Canale che non parte: basta un Indietro per tornare alla Home, prima ne servivano due.\n- Logo d'avvio piu' fluido sulla TV: aloni e neve pesano molto meno, e la Home si prepara quando il logo e' fermo.\n- Registro errori: per Mediaset, La7 e Discovery dice quanto ci ha messo il sito, dove stava il video e se ha chiesto l'accesso.",
   "channels": {
-    "updated": 1798131407,
-    "sha256": "c524b2f3468b2d4ff3176a830f3dbca3ecf1faaa27d97f5939c8144a04b53076",
+    "updated": 1798136666,
+    "sha256": "cfbcaf49a7af3cb0f8b247f35a06ac9441efd551a2ee480a9c9b80e95d3f3ac8",
     "file": "channels.bin"
   }
 }
