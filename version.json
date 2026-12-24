@@ -1,12 +1,12 @@
 {
-  "versionCode": 218,
-  "versionName": "3.08",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.08/TelaioTV-3.08.apk",
-  "apkSha256": "3365de2ec7de219b1a93b51ab74157ae69f15b9841dcccc7bab245ee8bfaaaa2",
-  "notes": "- Home classica sul telefono: tolte le pillole in alto. Portavano alle sezioni, ma sembravano le schede dell'Atlante.\n- Home classica sul telefono: la mappa d'Italia sta subito sotto \"La tua TV\", grande come nell'Atlante. Toccando una regione si arriva ai suoi canali.\n- \"Novita'\" e \"Piu' visti\" anche nella Home classica, dentro Saperi (nella 3.07 c'erano solo nell'Atlante).\n- Sulla TV la Home classica tiene pillole e mappa in fondo: col telecomando servono per non scorrere tutto.",
+  "versionCode": 219,
+  "versionName": "3.09",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.09/TelaioTV-3.09.apk",
+  "apkSha256": "dd0cfbd8431edc21a4d9af8394da4e3b05e31b7265e5388c57658a274f83e841",
+  "notes": "- Atlante su telefono e tablet: con \"Tutta Italia\" la mappa grigia non c'e' piu', cosi' schede e canali partono subito in alto. Con \"Per regione\" la mappa torna, per scegliere la regione. Sulla TV non cambia: sta di lato e non toglie spazio.",
   "channels": {
-    "updated": 1798109708,
-    "sha256": "892ad3d198fd4fbeed1961cf247e87d664be11439e2b1058cf985c85ba1d1524",
+    "updated": 1798111602,
+    "sha256": "7c8a023bd5c12cc5cc6cf74e07456b34a400809b7f46900534176260563fbb91",
     "file": "channels.bin"
   }
 }
