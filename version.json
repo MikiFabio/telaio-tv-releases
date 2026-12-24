@@ -1,12 +1,12 @@
 {
-  "versionCode": 216,
-  "versionName": "3.06",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.06/TelaioTV-3.06.apk",
-  "apkSha256": "7ed219f343c9131ef1539485d6fd1e71ce008f8f6c89938853c25ebec881bc5b",
-  "notes": "- TV2000 (28) riparato: la diretta ha cambiato server. Il nuovo indirizzo viene dal sito ufficiale; \"Pagina ufficiale\" apre Play2000.\n- Rai Scuola tolto: il canale ha chiuso. Al suo posto, in Cultura e documentari, c'e' Italiana (57), prima in Altri.",
+  "versionCode": 217,
+  "versionName": "3.07",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.07/TelaioTV-3.07.apk",
+  "apkSha256": "a587feff55c74e41f479bb90e4593549e6b793b8bef15c73e7de4b008f14867f",
+  "notes": "- \"Saperi\" solo da fonti affidabili: 25 canali di enti, universita', musei, fondazioni ed editori noti. Tolti 16 canali di privati e aziende e UniNettuno (negli ultimi video quasi solo promozione).\n- Nuovi argomenti: Scienza, Arte e storia, Economia e consumi. Tolti Riparazioni e Casa e fai da te: nessuna fonte istituzionale trovata.\n- In cima \"Novita'\" (l'ultimo video di ogni canale) e \"Piu' visti\" (il video recente piu' visto di ogni canale). Si aggiornano da soli; i video dichiarati pubblicita' nel titolo non vi compaiono.\n- In ogni argomento i canali sono in ordine di popolarita'.\n- Cucina: Italia Squisita, Cookist, GialloZafferano, Gambero Rosso, Il Cucchiaio d'Argento, Slow Food.\n- Podcast: restano 37, di enti, universita', radio, testate, editori e associazioni riconoscibili. Tolti 18 di autori privati o non verificabili.",
   "channels": {
-    "updated": 1798104585,
-    "sha256": "bb32a7cf4905932e00be155ce9cbe5c77698863cb17ce744b0fed0141d1ba845",
+    "updated": 1798108850,
+    "sha256": "7485e54b786359356177b2b51bd8c8b08c492e958211e94649fce372aec538ef",
     "file": "channels.bin"
   }
 }
