@@ -1,12 +1,12 @@
 {
-  "versionCode": 221,
-  "versionName": "3.11",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.11/TelaioTV-3.11.apk",
-  "apkSha256": "a85d9ce9bf9394e1446b778f932d7f63bacf4e516625a9bd50a8e620a1e2cab1",
-  "notes": "- Sottotitoli automatici anche su Android 8, 9, 10, 11 e 12 (prima serviva Android 13), sperimentali. Telaio riconosce le parole da solo: niente microfono, l'audio non esce dal dispositivo.\n- La prima volta scarica circa 50 MB dal sito di Vosk e ne controlla l'impronta. Se il dispositivo non ce la fa, i sottotitoli si spengono e lo dicono: il video va avanti.\n- Android 13 o successivi senza riconoscimento in italiano: Telaio propone il suo.\n- \"Sottotitoli del canale\": compare nella rotella se il flusso contiene quelli ufficiali dell'emittente.\n- Canali YouTube, Dailymotion e Twitch: la voce resta nel menu e dice che li' non sono disponibili.",
+  "versionCode": 222,
+  "versionName": "3.12",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.12/TelaioTV-3.12.apk",
+  "apkSha256": "60b167ac5aabf3e33964a11fc8533cf2add5736d8d2b39eb46b7282167042081",
+  "notes": "- TV8, Cielo e Sky TG24 partono nel lettore di Telaio come i canali Rai: stessa barra, qualita', sottotitoli automatici, doppia visione e trasmissione alla TV. Si vedono solo dall'Italia (o con la VPN).\n- Canali Mediaset, La7, La7 Cinema e canali Discovery (Nove, Real Time, DMAX, Giallo, Food Network, HGTV, Discovery, Discovery Turbo): si aprono nel lettore, non piu' nel sito o in un'altra app. Telaio usa il player del sito ufficiale e lo mette a tutto schermo; la pubblicita' resta quella del sito.\n- Mediaset e La7 chiedono un account gratuito: se il sito lo chiede compare \"Accedi\" e si entra dalla sua pagina, dentro Telaio, anche col telecomando. Si fa una volta sola, poi il canale riparte.\n- Impostazioni, \"Accessi\": per entrare prima o uscire. La password va solo al sito: Telaio non la legge e non la salva.\n- Cookie di questi siti: Telaio sceglie sempre \"Continua senza accettare\".\n- L'app ufficiale, se installata, si apre dalla rotella del lettore.\n- Rai e Sky: se la diretta si ferma dopo un po', Telaio la riapre da solo una volta.",
   "channels": {
-    "updated": 1798119522,
-    "sha256": "9a063e0dadec5fe244c5a12740c8d5efd139ecb4a89a47a2548cc36f7e88784f",
+    "updated": 1798131407,
+    "sha256": "c524b2f3468b2d4ff3176a830f3dbca3ecf1faaa27d97f5939c8144a04b53076",
     "file": "channels.bin"
   }
 }
